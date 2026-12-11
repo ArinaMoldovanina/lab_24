@@ -33,10 +33,6 @@ for text, label, probs in zip(examples, pipe.predict(examples),
     print(text, '->', label, 'p(1)=', round(probs[1],3))
 
 
-print("\n" + "="*50)
-print("06 / САМОСТОЯТЕЛЬНАЯ ПРАКТИКА")
-print("="*50)
-
 # ==========================================
 # ЗАДАНИЕ 1. Новые слова
 # ==========================================
